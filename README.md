@@ -19,6 +19,10 @@ npm install
 Copia el archivo de entorno:
 
 ```bash
+# Windows
+copy .env.example .env
+
+# Mac/Linux
 cp .env.example .env
 ```
 
