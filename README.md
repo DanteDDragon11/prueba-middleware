@@ -11,7 +11,7 @@ API en Node.js que consume productos de DummyJSON, aplica un impuesto del 16% y 
 ## Instalación
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/DanteDDragon11/catalog-middleware.git
 cd catalog-middleware
 npm install
 ```
