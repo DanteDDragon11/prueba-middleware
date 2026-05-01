@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  catalog-api:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - EXTERNAL_API_BASE_URL=https://dummyjson.com
+      - EXTERNAL_API_TIMEOUT_MS=5000
+      - TAX_RATE=0.16
+      - LOW_STOCK_THRESHOLD=10
